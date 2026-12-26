@@ -5,10 +5,17 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
-    "test": "node --test --test-isolation=none test/*.ts",
-    "preview": "vite preview --configLoader native"
+    "test": "node --test test/*.test.ts",
+    "start": "node src/start.ts"
   },
   "dependencies": {
+    "@fontsource/khand": "^6.0.0",
+    "@fontsource/mukta": "^6.0.0",
+    "@fontsource/rozha-one": "^6.0.0",
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "@react-three/postprocessing": "^3.2.2",
+    "postprocessing": "6.39.6",
     "react": "19.2.7",
     "react-dom": "19.2.7",
     "socket.io": "4.8.3",
@@ -20,6 +27,7 @@
     "@types/react": "19.2.17",
     "@types/react-dom": "19.2.3",
     "@types/three": "0.184.1",
+    "@vitejs/plugin-react": "^5.2.0",
     "typescript": "5.9.3",
     "vite": "7.3.8"
   }
